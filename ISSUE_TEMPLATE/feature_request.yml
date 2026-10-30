@@ -1,0 +1,80 @@
+name: Feature Request
+description: Propose a new feature, capability, or improvement for a Nexment project.
+title: "[Feature]: "
+labels:
+  - enhancement
+
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for helping Nexment improve.
+
+        We welcome thoughtful proposals that address real problems and align
+        with the goals of the relevant project.
+
+        Before submitting, search existing issues and review the project's
+        documentation.
+
+        Feature requests are proposals, not guarantees of implementation.
+        Projects may differ in scope, priorities, development stage, and
+        available maintenance resources.
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or Motivation
+      description: What problem, limitation, or unmet need should this feature address?
+      placeholder: Explain the problem and why it matters.
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed Solution
+      description: Describe the feature or improvement you would like to see.
+      placeholder: Explain how you envision the feature working.
+    validations:
+      required: true
+
+  - type: textarea
+    id: use_cases
+    attributes:
+      label: Use Cases and Benefits
+      description: Who would benefit from this feature, and how would they use it?
+      placeholder: |
+        - Intended users:
+        - Example use case:
+        - Expected benefit:
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives Considered
+      description: Describe any existing solutions, workarounds, or alternative approaches.
+      placeholder: Explain any alternatives you have considered.
+    validations:
+      required: false
+
+  - type: textarea
+    id: additional
+    attributes:
+      label: Additional Context
+      description: Include examples, mockups, references, or other relevant information.
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: checklist
+    attributes:
+      label: Checklist
+      options:
+        - label: I searched existing issues for similar proposals.
+          required: true
+        - label: I reviewed the project's purpose and relevant documentation.
+          required: true
+        - label: I have explained the problem this proposal aims to solve.
+          required: true

@@ -1,0 +1,65 @@
+name: General Issue
+description: Raise a project-related concern or request that does not fit another template.
+title: "[General]: "
+
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this form only when the other issue templates do not fit your concern.
+
+        Before submitting, review the project's documentation and search
+        existing issues to avoid duplicates.
+
+        For security vulnerabilities, follow the reporting instructions in
+        the Nexment organization's SECURITY.md. Do not disclose vulnerabilities
+        in public issues.
+
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+      description: Briefly explain the issue, concern, or request.
+      placeholder: Provide a concise summary.
+    validations:
+      required: true
+
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      description: Provide relevant context, observations, or supporting information.
+      placeholder: |
+        Explain the situation.
+        Include relevant links or examples where appropriate.
+    validations:
+      required: true
+
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Expected Outcome
+      description: Explain what resolution, clarification, or outcome you are looking for.
+      placeholder: Describe the desired outcome.
+    validations:
+      required: false
+
+  - type: textarea
+    id: additional
+    attributes:
+      label: Additional Context
+      description: Include any other information that may help maintainers understand your issue.
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: checklist
+    attributes:
+      label: Checklist
+      options:
+        - label: I checked whether another issue template is more appropriate.
+          required: true
+        - label: I searched existing issues for similar concerns.
+          required: true
+        - label: I have not included secrets or sensitive personal information.
+          required: true

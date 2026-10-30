@@ -1,0 +1,99 @@
+name: Bug Report
+description: Report a reproducible bug in a Nexment project.
+title: "[Bug]: "
+labels:
+  - bug
+
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for helping improve Nexment.
+
+        Before submitting, search existing issues for duplicates and check
+        the project's documentation.
+
+        Do not report security vulnerabilities in public issues. Follow
+        the reporting instructions in the organization's SECURITY.md.
+
+  - type: textarea
+    id: summary
+    attributes:
+      label: Bug Description
+      description: Clearly explain the problem and its impact.
+      placeholder: Describe what went wrong.
+    validations:
+      required: true
+
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps to Reproduce
+      description: Provide clear steps to reproduce the issue.
+      placeholder: |
+        1. Run ...
+        2. Execute ...
+        3. Observe ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected Behaviour
+      description: What should have happened?
+      placeholder: Describe the expected result.
+    validations:
+      required: true
+
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual Behaviour
+      description: What happened instead?
+      placeholder: Describe the actual result.
+    validations:
+      required: true
+
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: Include relevant system details and software versions, if applicable.
+      placeholder: |
+        OS:
+        Nexment project/version:
+        Runtime or compiler:
+        Relevant dependencies:
+    validations:
+      required: false
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs and Screenshots
+      description: Include relevant error messages, logs, or screenshots. Remove secrets and personal information.
+      render: text
+      placeholder: Paste relevant logs or describe the attached screenshots.
+    validations:
+      required: false
+
+  - type: textarea
+    id: additional
+    attributes:
+      label: Additional Context
+      description: Include any other information that might help investigate the issue.
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: checklist
+    attributes:
+      label: Checklist
+      options:
+        - label: I searched existing issues for duplicates.
+          required: true
+        - label: I provided enough information to help investigate this bug.
+          required: true
+        - label: I removed secrets and sensitive information.
+          required: true

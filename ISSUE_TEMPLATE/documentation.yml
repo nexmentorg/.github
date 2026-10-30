@@ -1,0 +1,77 @@
+name: Documentation Improvement
+description: Report incorrect, missing, outdated, or unclear documentation.
+title: "[Docs]: "
+labels:
+  - documentation
+
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Help us make Nexment's documentation accurate, clear, and useful.
+
+        Before submitting, check whether the issue has already been reported.
+        Report security vulnerabilities through the official security reporting
+        process, not through public issues.
+
+  - type: textarea
+    id: location
+    attributes:
+      label: Documentation Location
+      description: Link the relevant page, file, section, or repository path.
+      placeholder: Provide a URL or file path.
+    validations:
+      required: true
+
+  - type: dropdown
+    id: category
+    attributes:
+      label: Type of Issue
+      description: Select the category that best describes the problem.
+      options:
+        - Incorrect information
+        - Missing information
+        - Unclear explanation
+        - Typographical or grammatical error
+        - Missing example
+        - Outdated instructions
+        - Broken link
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem Description
+      description: Explain what is incorrect, missing, outdated, or unclear.
+      placeholder: Describe the documentation problem.
+    validations:
+      required: true
+
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: Suggested Improvement
+      description: Suggest a correction or explain how the documentation could be improved.
+      placeholder: Describe your suggested change, if you have one.
+    validations:
+      required: false
+
+  - type: textarea
+    id: additional
+    attributes:
+      label: Additional Context
+      description: Include relevant examples, screenshots, or other information.
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: checklist
+    attributes:
+      label: Checklist
+      options:
+        - label: I checked for existing issues about this documentation problem.
+          required: true
+        - label: I verified that the reported location is relevant to the issue.
+          required: true

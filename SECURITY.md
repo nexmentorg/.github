@@ -10,7 +10,7 @@ We encourage responsible security research that protects users, respects privacy
 
 ## Reporting a Vulnerability
 
-**Email:** [admin@nexment.org](mailto:admin@nexment.org)
+**Email:** [security@nexment.org](mailto:security@nexment.org)
 
 If you discover a potential security vulnerability in a Nexment project, product, or service, report it directly to the security contact above.
 
@@ -120,12 +120,10 @@ For security reports and questions about this policy, contact:
 
 **Nexment Security**
 
-[admin@nexment.org](mailto:admin@nexment.org)
+[security@nexment.org](mailto:security@nexment.org)
 
 Please use this address for security concerns rather than opening a public GitHub issue.
 
 ---
 
 **Security is a shared responsibility. Thank you for helping us build safer software.**
-
-**Nexment — Build. Learn. Connect. Grow.**

@@ -1,70 +1,92 @@
-<div align="center">
+<p align="center">
+  <img src="./avatar.png" width="110" alt="Nexment">
+</p>
 
-<img src="logo.png" alt="Nexment Logo" width="110" />
+<h1 align="center">Nexment</h1>
 
-# NEXMENT
+<p align="center">
+  <strong>Build the web. Your way.</strong>
+</p>
 
-**Build. Learn. Connect. Grow.**
+<p align="center">
+  Developer infrastructure for building modern web applications.
+</p>
 
-An evolving developer organisation building open-source software, developer tools, learning resources, and opportunities for collaboration.
+<p align="center">
+  <img src="./dark-banner.png" width="100%" alt="Nexment">
+</p>
 
-<br />
+<br>
 
-<img src="banner.png" alt="Nexment — Build. Learn. Connect. Grow." width="90%" />
+## ✦ What is Nexment?
 
-<br />
+Nexment is building a developer-first cloud platform for the modern web.
 
-[**Website**](https://nexment.org) ·
-[**GitHub**](https://github.com/nexmentorg) ·
-[**YouTube**](https://www.youtube.com/@nexmentorg)
+From databases and authentication to storage, functions, security, and AI infrastructure — we're bringing the essential pieces of application development into one ecosystem.
 
-</div>
-
----
-
-## About Nexment
-
-**Nexment** is a developer-focused organisation working towards a place where people can build software, explore ideas, share knowledge, and collaborate on meaningful projects.
-
-Our goal is to create useful technology, make technical learning more accessible, and encourage developers to build, contribute, and grow together.
-
-Nexment is a work in progress. We're developing our projects, exploring new ideas, and building the foundations of an organisation that can grow with the developer community.
-
-## What We're Building
-
-Our long-term vision includes several interconnected areas:
-
-- **Nexment Projects** — Open-source software, developer tools, and experimental projects designed to solve real problems.
-- **Nexment Community** — Opportunities for developers to connect, share their work, exchange ideas, and collaborate on projects.
-- **Nexment Academy** — Technical courses, educational resources, and practical learning experiences for developers.
-
-These areas represent our direction as we continue to build and evolve. Their scope and availability will develop alongside Nexment itself.
-
-## Our Principles
-
-- **Build** — Create useful software and turn ideas into working projects.
-- **Learn** — Develop technical skills through experimentation, practice, and sharing knowledge.
-- **Connect** — Encourage collaboration, open communication, and participation in open source.
-- **Grow** — Improve our projects, our skills, and our organisation through consistent effort.
-
-## Get Involved
-
-Nexment is being built one project at a time. Whether you're exploring our work, suggesting an idea, reporting a bug, or contributing code, your participation can help shape what Nexment becomes.
-
-- **Explore Projects:** [Browse our repositories](https://github.com/orgs/nexmentorg/repositories)
-- **Contribute:** Check the contribution guidelines in the repository you're interested in.
-- **Follow Our Progress:** [Visit our YouTube channel](https://www.youtube.com/@nexmentorg)
-
-As Nexment develops, we'll continue exploring new projects, ideas, and ways for developers to participate.
+**Cloud when you want it. Self-host when you need it.**
 
 ---
 
-<div align="center">
+## ⚙️ What we're building
 
-**Nexment**
+| | |
+|---|---|
+| 🗄️ **Database** | Flexible infrastructure for application data |
+| 🔐 **Authentication** | Simple and secure auth for modern apps |
+| 📦 **Storage** | Reliable object storage for your applications |
+| ⚡ **Functions** | Backend logic without the infrastructure headache |
+| 🛡️ **Security** | Tools to keep applications and infrastructure secure |
+| ✦ **AI** | Infrastructure for the next generation of applications |
 
-*Build. Learn. Connect. Grow.*
+And more is coming.
 
-Building the future, one project at a time.
+---
 
-</div>
+## 🧩 Our philosophy
+
+**Simple.**  
+Infrastructure shouldn't feel complicated.
+
+**Open.**  
+Use the cloud. Self-host it. Own your stack.
+
+**Developer-first.**  
+Great APIs, great tooling, great documentation.
+
+**Composable.**  
+Use what you need. Build the rest yourself.
+
+---
+
+## 🚀 Projects
+
+Some of the things we're working on:
+
+**Gluewall DB** — A self-hostable NoSQL database built for modern web applications.
+
+**Nexment Cloud** — Managed infrastructure for developers who don't want to manage infrastructure.
+
+**Nexment Academy** — Learn by building, experimenting, and understanding how things actually work.
+
+---
+
+## 🌱 Building in public
+
+Nexment is still early.
+
+We're experimenting, building open source, learning from developers, and figuring out what the future of the platform should look like.
+
+If you're interested in **developer tools, cloud infrastructure, open source, or building for the web**, you're in the right place.
+
+<br>
+
+<p align="center">
+  <strong>Build the web. Your way.</strong>
+</p>
+
+<p align="center">
+  <a href="https://nexment.org">Website</a>
+  &nbsp; · &nbsp;
+  <a href="https://github.com/nexmentorg">GitHub</a>
+</p>

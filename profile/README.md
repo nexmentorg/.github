@@ -1,92 +1,37 @@
 <p align="center">
-  <img src="./avatar.png" width="110" alt="Nexment">
+<img src="banner.png" alt="Nexment banner" width="100%">
 </p>
 
-<h1 align="center">Nexment</h1>
+<p align="center"><img src="avatar.png" alt="Nexment" width="90"></p>
 
-<p align="center">
-  <strong>Build the web. Your way.</strong>
-</p>
+<h2 align="center">For things that start with “what if…”</h2>
 
-<p align="center">
-  Developer infrastructure for building modern web applications.
-</p>
-
-<p align="center">
-  <img src="./dark-banner.png" width="100%" alt="Nexment">
-</p>
-
-<br>
-
-## ✦ What is Nexment?
-
-Nexment is building a developer-first cloud platform for the modern web.
-
-From databases and authentication to storage, functions, security, and AI infrastructure — we're bringing the essential pieces of application development into one ecosystem.
-
-**Cloud when you want it. Self-host when you need it.**
+<p align="center">We build open tools, weird experiments, and things we think should exist.</p>
 
 ---
 
-## ⚙️ What we're building
+### what are we doing here?
 
-| | |
-|---|---|
-| 🗄️ **Database** | Flexible infrastructure for application data |
-| 🔐 **Authentication** | Simple and secure auth for modern apps |
-| 📦 **Storage** | Reliable object storage for your applications |
-| ⚡ **Functions** | Backend logic without the infrastructure headache |
-| 🛡️ **Security** | Tools to keep applications and infrastructure secure |
-| ✦ **AI** | Infrastructure for the next generation of applications |
+Mostly building things.
 
-And more is coming.
+Sometimes they become useful tools.
+Sometimes they become open source projects.
+Sometimes we spend three weeks solving a problem that probably did not need solving.
 
----
+Either way, it gets built.
 
-## 🧩 Our philosophy
+### what you’ll find here
 
-**Simple.**  
-Infrastructure shouldn't feel complicated.
+Developer tools, libraries, web stuff, experiments, ideas, and whatever we're currently obsessed with.
 
-**Open.**  
-Use the cloud. Self-host it. Own your stack.
+Everything is open when it makes sense. Take it, change it, break it, improve it, build something weird with it.
 
-**Developer-first.**  
-Great APIs, great tooling, great documentation.
+### currently building
 
-**Composable.**  
-Use what you need. Build the rest yourself.
+**Nexment is still figuring itself out.**
+
+That is kind of the fun part.
 
 ---
 
-## 🚀 Projects
-
-Some of the things we're working on:
-
-**Gluewall DB** — A self-hostable NoSQL database built for modern web applications.
-
-**Nexment Cloud** — Managed infrastructure for developers who don't want to manage infrastructure.
-
-**Nexment Academy** — Learn by building, experimenting, and understanding how things actually work.
-
----
-
-## 🌱 Building in public
-
-Nexment is still early.
-
-We're experimenting, building open source, learning from developers, and figuring out what the future of the platform should look like.
-
-If you're interested in **developer tools, cloud infrastructure, open source, or building for the web**, you're in the right place.
-
-<br>
-
-<p align="center">
-  <strong>Build the web. Your way.</strong>
-</p>
-
-<p align="center">
-  <a href="https://nexment.org">Website</a>
-  &nbsp; · &nbsp;
-  <a href="https://github.com/nexmentorg">GitHub</a>
-</p>
+<p align="center">   build something. make it yours.</p>

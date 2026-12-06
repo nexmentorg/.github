@@ -1,4 +1,4 @@
-# Nexment — Organization-Wide Community Files
+# Nexment — Organization-Wide Health Files
 
 This repository contains **default community health files, contribution
 guidelines, and templates** for repositories across the Nexment organization.

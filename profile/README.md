@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="./banner.png" alt="Nexment" width="100%">
+  <img src="../assets//banner.png" alt="Nexment" width="100%">
 </p>
 
 <p align="center">
-  <img src="./avatar.png" alt="Nexment logo" width="88">
+  <img src="../assets/logos/avatar.png" alt="Nexment logo" width="88">
 </p>
 
 <h2 align="center">Open developer tools, engineered to last.</h2>

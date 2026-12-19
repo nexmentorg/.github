@@ -53,7 +53,7 @@ These are commitments, not slogans. If we ever break one, open an issue and hold
 **Our code**
 
 - **Apache-2.0** for local tools, libraries and SDKs.
-- **GPL-3.0** for server software we release so people can self-host it.
+- **AGPL-3.0** for server software we release so people can self-host it.
 - Every repository ships with a README, a license, contributing notes, a security policy and a changelog.
 
 **Our business**
